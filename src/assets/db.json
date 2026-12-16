@@ -1,0 +1,133 @@
+{
+  "courses": [
+    {
+      "cname": "Java",
+      "fees": "50000",
+      "duration": "6 Months",
+      "id": "EXjlB1xh4Ac"
+    },
+    {
+      "cname": "Python",
+      "fees": "60000",
+      "duration": "6 Months",
+      "id": "1PrnNuJibmU"
+    },
+    {
+      "cname": "Spring",
+      "fees": "20000",
+      "duration": "2 Months",
+      "id": "PQoIpm4oKNw"
+    }
+  ],
+  "students": [
+    {
+      "name": "Rashmi Kothawade",
+      "email": "rashmikothawade2003@gmail.com",
+      "password": "Rashmi2003",
+      "contact": "7249034915",
+      "gender": "female",
+      "course": [
+        "spring",
+        "react"
+      ],
+      "batch": "B213",
+      "dob": "2003-09-02",
+      "address": {
+        "pincode": "423301",
+        "area": "Satana",
+        "city": "Pune"
+      },
+      "imageUrl": "https://img.icons8.com/color/1200/user-female-circle--v3.jpg",
+      "id": "cttY6eU9ITI"
+    },
+    {
+      "name": "Gauri",
+      "email": "gauri@gmail.com",
+      "password": "gauri@2004",
+      "contact": "8747893474",
+      "gender": "female",
+      "course": [
+        "spring",
+        "react"
+      ],
+      "batch": "B212",
+      "dob": "2004-04-05",
+      "address": {
+        "pincode": "635454",
+        "area": "KarveNagar",
+        "city": "Pune"
+      },
+      "imageUrl": "https://www.clipartkey.com/mpngs/m/59-597313_passport-size-photo-dummy.png",
+      "id": "Hb_hvz2Uxb0"
+    }
+  ],
+  "persons": [
+    {
+      "id": "101",
+      "name": "Sharad",
+      "email": "sharad@gmail.com",
+      "contact": [
+        7249034915,
+        9922499183
+      ],
+      "company": {
+        "name": "XYZ Kirana Store",
+        "address": "Satana",
+        "conatact": 7447554234
+      },
+      "address": {
+        "pincode": 423301,
+        "area": "Dhangar Galli",
+        "city": "Satana"
+      },
+      "educationDetails": {
+        "collegeName": "KTHM Nashik",
+        "address": "College Road",
+        "year": 2000,
+        "degreeName": "MA",
+        "branch": "Marathi",
+        "marks": 78.5
+      },
+      "bankdetails": {
+        "bankName": "Bank of Baroda",
+        "branchName": "Satana",
+        "accno": 3431201104493,
+        "IFSC-Code": "BOB0SATANA"
+      }
+    },
+    {
+      "id": "rg484cuZXJM",
+      "name": "Shlok",
+      "email": "shlok@gmail.com",
+      "contact": [
+        8080540188,
+        7249034913
+      ],
+      "company": {
+        "name": "TCS",
+        "address": "Hinjewadi Phase 3 Pune",
+        "conatact": 7447554234
+      },
+      "address": {
+        "pincode": 423301,
+        "area": " Tilak Road",
+        "city": "Satana"
+      },
+      "educationDetails": {
+        "collegeName": "K K Wagh Nashik",
+        "address": "College Road",
+        "year": 2022,
+        "degreeName": "BE",
+        "branch": "Computer Science and Engineering",
+        "marks": 88.5
+      },
+      "bankdetails": {
+        "bankName": "Union Bank",
+        "branchName": "Satana",
+        "accno": 3431201104493,
+        "IFSC-Code": "UNIBKSATANA"
+      }
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
