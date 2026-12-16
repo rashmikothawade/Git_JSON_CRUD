@@ -1,0 +1,38 @@
+.error-popup {
+    color: red;
+    font-size: 12px;
+    background-color: #fff;
+    border: 1px solid red;
+    padding: 5px;
+    border-radius: 5px;
+    display: block;
+    width: fit-content;
+    margin: auto;
+    position: relative;
+    display: inline-block;
+}
+
+.admindiv {
+    padding-top: 30px;
+    margin-top: 30px;
+   height: 40%;
+   width: 50%;
+    margin: auto;
+    text-align: center;
+    background-color: rgb(197, 172, 236);
+}
+
+.btndiv {
+    padding: auto;
+    height: 20%;
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+.courseformdiv{
+     margin: auto;
+    text-align: center;
+    background-color: rgb(197, 172, 236);
+    height: 300px;
+    width: 500px;
+}
